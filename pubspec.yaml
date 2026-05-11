@@ -1,0 +1,27 @@
+name: ee_offline_book_chatbot
+description: Offline Electrical Engineering book chatbot for Android. Upload PDF/DOCX/TXT books and ask questions without internet.
+publish_to: 'none'
+version: 1.0.0+1
+
+environment:
+  sdk: '>=3.4.0 <4.0.0'
+
+dependencies:
+  flutter:
+    sdk: flutter
+  cupertino_icons: ^1.0.8
+  file_picker: ^11.0.2
+  path_provider: ^2.1.5
+  path: ^1.9.0
+  syncfusion_flutter_pdf: ^33.2.5
+  archive: ^4.0.7
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  flutter_lints: ^5.0.0
+
+flutter:
+  uses-material-design: true
+  assets:
+    - assets/
